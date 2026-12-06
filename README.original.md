@@ -1,4 +1,4 @@
-# Readora
+# Inkwell
 
 > A platform where people **discover, read, write, publish, and monetize** novels, short stories, poems, comics, and serialized content.
 >
@@ -50,8 +50,8 @@ and are CORS-enabled for the Expo app. Auth is **token-based**: send
 | `GET` | `/api/categories` | Genres with story counts | — |
 | `GET` | `/api/tags` | Tag list | — |
 
-**Demo accounts** (seeded; password `password123`): reader `amara@readora.test`,
-writers `R. Castellan` → `rcastellan@readora.test` etc., admin `admin@readora.test`.
+**Demo accounts** (seeded; password `password123`): reader `amara@inkwell.test`,
+writers `R. Castellan` → `rcastellan@inkwell.test` etc., admin `admin@inkwell.test`.
 
 ```
 api/
@@ -108,7 +108,7 @@ a live "Connected" status from `GET /api/health`.
 
 ```
 frontend/
-  App.tsx                 # Readora home screen (backend connection check)
+  App.tsx                 # Inkwell home screen (backend connection check)
   src/
     config/api.ts         # API base URL resolution
     services/api.ts       # typed API client (apiGet / fetchHealth)

@@ -26,7 +26,7 @@ class HealthController extends ApiController
         }
 
         return $this->ok([
-            'app' => env('APP_NAME', 'Readora'),
+            'app' => env('APP_NAME', 'Inkwell'),
             'status' => 'up',
             'framework' => 'NexaPHP',
             'php' => PHP_VERSION,

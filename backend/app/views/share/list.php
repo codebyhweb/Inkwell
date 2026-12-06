@@ -11,7 +11,7 @@ $listUrl = htmlspecialchars($meta['url']);
     <p style="margin-top:12px;font-size:14px"><?= htmlspecialchars((string) $list['description']) ?></p>
   <?php endif; ?>
   <div class="share-bar">
-    <a class="btn" href="/">Open on Readora</a>
+    <a class="btn" href="/">Open on Inkwell</a>
     <button class="btn ghost" type="button" data-copy="<?= $listUrl ?>">Copy link</button>
     <button class="btn ghost" type="button" data-native-share data-url="<?= $listUrl ?>" data-title="<?= htmlspecialchars($list['name']) ?>">Share</button>
   </div>

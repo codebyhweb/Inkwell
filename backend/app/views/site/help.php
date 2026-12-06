@@ -40,7 +40,7 @@
       <details><summary>Why can't I publish my story?</summary><p>Publishing requires a description, a cover, at least one genre, a language, a content rating, a completion status, a copyright declaration and at least one published chapter. The studio lists exactly what is missing.</p></details>
       <details><summary>Does my draft save automatically?</summary><p>Yes, chapters autosave every few seconds while you type. Drafts stay private until you publish them.</p></details>
       <details><summary>Can I schedule a chapter?</summary><p>Chapter statuses include scheduled. A scheduled chapter stays hidden until its publish time.</p></details>
-      <details><summary>Why did my chapter order change?</summary><p>Chapters are numbered sequentially. If you reorder them, Readora renumbers automatically to keep numbers consistent.</p></details>
+      <details><summary>Why did my chapter order change?</summary><p>Chapters are numbered sequentially. If you reorder them, Inkwell renumbers automatically to keep numbers consistent.</p></details>
       <details><summary>Someone posted my work. What do I do?</summary><p>File a takedown under our <a href="/copyright">Copyright &amp; DMCA</a> policy with the original and the infringing link. You must own the copyright or be authorised to act for the owner.</p></details>
     </div>
   </div>

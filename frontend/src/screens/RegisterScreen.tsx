@@ -54,7 +54,7 @@ export function RegisterScreen({ navigation }: Props) {
         password,
       });
       await signIn(res.data);
-      showToast('Account created — welcome to Readora!', 'success');
+      showToast('Account created — welcome to Inkwell!', 'success');
       navigation.replace('Interests');
     } catch (e) {
       showToast(e instanceof Error ? e.message : 'Something went wrong. Please try again.', 'error');
@@ -82,7 +82,7 @@ export function RegisterScreen({ navigation }: Props) {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
-          <Text style={[styles.heading, { color: colors.text, fontFamily: fonts.heading }]}>Join Readora</Text>
+          <Text style={[styles.heading, { color: colors.text, fontFamily: fonts.heading }]}>Join Inkwell</Text>
           <Text style={[styles.sub, { color: colors.muted, fontFamily: fonts.body }]}>
             Start reading your next favorite story today.
           </Text>

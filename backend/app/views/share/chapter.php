@@ -11,7 +11,7 @@ $storyUrl = htmlspecialchars($meta['url']);
   </div>
   <h1>Chapter <?= (int) $chapter['chapter_number'] ?>: <?= htmlspecialchars((string) $chapter['title']) ?></h1>
   <div class="share-bar">
-    <a class="btn" href="/">Keep reading on Readora</a>
+    <a class="btn" href="/">Keep reading on Inkwell</a>
     <button class="btn ghost" type="button" data-copy="<?= $storyUrl ?>">Copy link</button>
     <button class="btn ghost" type="button" data-native-share data-url="<?= $storyUrl ?>" data-title="<?= htmlspecialchars((string) $chapter['title']) ?>">Share</button>
   </div>

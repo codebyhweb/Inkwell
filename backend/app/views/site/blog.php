@@ -1,7 +1,7 @@
 <section class="page-head">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Journal</div>
-    <h1>The Readora Journal.</h1>
+    <h1>The Inkwell Journal.</h1>
     <p>Notes on building a reading platform, on serial fiction as a form, and on moderation done by people rather than filters.</p>
   </div>
 </section>
@@ -24,7 +24,7 @@
       <article class="card">
         <div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px">Trust &amp; safety</div>
         <h3>Moderation that keeps a receipt</h3>
-        <p>Every moderation decision on Readora records the administrator, the timestamp and the reason. Here is why that matters more than the policy text.</p>
+        <p>Every moderation decision on Inkwell records the administrator, the timestamp and the reason. Here is why that matters more than the policy text.</p>
         <p style="margin-top:14px;font-size:12px;color:var(--muted)">7 min read</p>
       </article>
       <article class="card">

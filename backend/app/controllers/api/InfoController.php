@@ -16,12 +16,12 @@ class InfoController extends ApiController
     public function index()
     {
         return $this->ok([
-            'name' => env('APP_NAME', 'Readora'),
+            'name' => env('APP_NAME', 'Inkwell'),
             'version' => '1.0.0',
             'endpoints' => [
                 ['method' => 'GET', 'path' => '/api', 'description' => 'API information'],
                 ['method' => 'GET', 'path' => '/api/health', 'description' => 'Service health check'],
             ],
-        ], 'Readora API');
+        ], 'Inkwell API');
     }
 }

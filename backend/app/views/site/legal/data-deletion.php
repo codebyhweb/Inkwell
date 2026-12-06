@@ -10,7 +10,7 @@ $legalNav = [
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Legal / Data Deletion</div>
     <h1>Data Deletion</h1>
-    <p>How to delete your account and what happens to your data afterwards. This page also serves as the data deletion disclosure required for the Readora app on Google Play.</p>
+    <p>How to delete your account and what happens to your data afterwards. This page also serves as the data deletion disclosure required for the Inkwell app on Google Play.</p>
     <div class="updated">Last updated: <?= htmlspecialchars($updated ?? '26 October 2026') ?></div>
   </div>
 </section>
@@ -26,7 +26,7 @@ $legalNav = [
     </aside>
     <div class="prose">
       <h2 id="two-options">Two ways to reduce your data</h2>
-      <p>Readora offers both deactivation and permanent deletion. They do different things.</p>
+      <p>Inkwell offers both deactivation and permanent deletion. They do different things.</p>
       <table>
         <tr><th></th><th>Deactivate</th><th>Delete</th></tr>
         <tr><td>Profile visible to others</td><td>No</td><td>No</td></tr>
@@ -37,7 +37,7 @@ $legalNav = [
 
       <h2 id="how">How to delete your account in the app</h2>
       <ol>
-        <li>Open Readora and sign in.</li>
+        <li>Open Inkwell and sign in.</li>
         <li>Go to <strong>Profile → Settings → Account &amp; security</strong>.</li>
         <li>Choose <strong>Request account deletion</strong> and confirm.</li>
         <li>You will be asked to confirm your password so an accidental tap cannot destroy your account.</li>
@@ -45,7 +45,7 @@ $legalNav = [
       <p>Deletion is processed immediately for public-facing content. Your account is then scheduled for full erasure.</p>
 
       <h2 id="email">If you cannot sign in</h2>
-      <p>Email <a href="mailto:privacy@readora.app">privacy@readora.app</a> from the address associated with the account, with the subject "Account deletion request". If you no longer have access to that inbox, we will ask for information that lets us verify ownership without giving us access to anyone else's data. We will confirm once the request has been processed.</p>
+      <p>Email <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a> from the address associated with the account, with the subject "Account deletion request". If you no longer have access to that inbox, we will ask for information that lets us verify ownership without giving us access to anyone else's data. We will confirm once the request has been processed.</p>
       <p>If your account was registered through a third-party sign-in, tell us which one so we can locate it.</p>
 
       <h2 id="what-is-deleted">What is deleted</h2>
@@ -72,16 +72,16 @@ $legalNav = [
       </ul>
 
       <h2 id="third-party">Third-party sign-in</h2>
-      <p>If you created your account using a third-party provider, deleting your Readora account does not delete your account with that provider. You must manage that separately through them.</p>
+      <p>If you created your account using a third-party provider, deleting your Inkwell account does not delete your account with that provider. You must manage that separately through them.</p>
 
       <h2 id="children">Accounts belonging to children</h2>
-      <p>If an account belongs to a child under 13, a parent or guardian can request deletion by emailing <a href="mailto:privacy@readora.app">privacy@readora.app</a>. We act on these requests as a priority and do not require the child's password.</p>
+      <p>If an account belongs to a child under 13, a parent or guardian can request deletion by emailing <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a>. We act on these requests as a priority and do not require the child's password.</p>
 
       <h2 id="timing">Timing</h2>
       <p>Public content is removed immediately on request. Full erasure from live systems completes within 30 days. Backup expiry completes within 90 days. You will receive a confirmation email when erasure is complete.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>Data deletion: <a href="mailto:privacy@readora.app">privacy@readora.app</a><br>See also the <a href="/privacy">Privacy Policy</a>.</p>
+      <p>Data deletion: <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a><br>See also the <a href="/privacy">Privacy Policy</a>.</p>
     </div>
   </div>
 </div>

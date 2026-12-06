@@ -1,7 +1,7 @@
 <section class="page-head">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Mobile App</div>
-    <h1>Readora for Android.</h1>
+    <h1>Inkwell for Android.</h1>
     <p>The full reading experience in your pocket: synced progress, offline-friendly reading, night mode and read-aloud — free on Google Play.</p>
   </div>
 </section>
@@ -33,7 +33,7 @@
       </div>
       <div class="card" id="download" style="text-align:center;padding:34px 26px">
         <div style="width:96px;height:96px;border-radius:22px;background:linear-gradient(150deg,#6F4E37,#B08968);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:Lora,serif;font-size:38px">R</div>
-        <h3 style="margin-bottom:6px">Readora</h3>
+        <h3 style="margin-bottom:6px">Inkwell</h3>
         <p style="color:var(--muted);font-size:13px;margin-bottom:20px">Android · in preparation</p>
         <p style="color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:20px">
           The Play Store listing is being finalised. Until then, the website and the Writer Studio are fully available in any browser.
@@ -49,7 +49,7 @@
     <div class="sect-head">
       <div class="kicker">Permissions</div>
       <h2>What the app asks for, and why.</h2>
-      <p>Readora requests the minimum needed to work. Nothing is used for advertising.</p>
+      <p>Inkwell requests the minimum needed to work. Nothing is used for advertising.</p>
     </div>
     <div class="cards">
       <div class="card"><h3>Photos and media</h3><p>Only when you choose a profile photo. The image is cropped and compressed before upload.</p></div>

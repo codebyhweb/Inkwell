@@ -16,7 +16,7 @@ class m0013_seed_notifications
     {
         $db = Application::$app->db->pdo;
 
-        $readerId = (int) $db->query("SELECT id FROM readers WHERE email = 'amara@readora.test' LIMIT 1")->fetchColumn();
+        $readerId = (int) $db->query("SELECT id FROM readers WHERE email = 'amara@inkwell.test' LIMIT 1")->fetchColumn();
         if (!$readerId) {
             return;
         }
@@ -79,7 +79,7 @@ class m0013_seed_notifications
             [
                 'type' => 'welcome',
                 'actor_writer_id' => null,
-                'data' => ['message' => 'Welcome to Readora — your next favorite story is waiting.'],
+                'data' => ['message' => 'Welcome to Inkwell — your next favorite story is waiting.'],
                 'url' => null,
                 'is_read' => 1,
                 'created_at' => date('Y-m-d H:i:s', strtotime('-6 days 9:00')),

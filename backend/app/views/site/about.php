@@ -1,8 +1,8 @@
 <section class="page-head">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / About</div>
-    <h1>About Readora.</h1>
-    <p>Readora is a reading and writing platform built for serialised fiction — the kind published a chapter at a time, by writers who are still figuring the story out as they go.</p>
+    <h1>About Inkwell.</h1>
+    <p>Inkwell is a reading and writing platform built for serialised fiction — the kind published a chapter at a time, by writers who are still figuring the story out as they go.</p>
   </div>
 </section>
 
@@ -12,7 +12,7 @@
       <div class="prose">
         <h2>Why we built this</h2>
         <p>Serial fiction has always existed — in newspapers, in forums, in comment threads and in group chats. What it has rarely had is a decent home. Existing platforms either bury new writers under an algorithmic feed or make reading feel like a task to be gamified.</p>
-        <p>Readora takes the opposite approach. The reader is clean and quiet. The library remembers where you stopped. Discovery comes from genres, tags and the authors you already chose to follow — not from a recommendation engine optimising for time spent.</p>
+        <p>Inkwell takes the opposite approach. The reader is clean and quiet. The library remembers where you stopped. Discovery comes from genres, tags and the authors you already chose to follow — not from a recommendation engine optimising for time spent.</p>
 
         <h2>Two audiences, one platform</h2>
         <p>The platform serves two distinct people, and both of them matter equally:</p>
@@ -33,7 +33,7 @@
         <p>Where the law requires action — copyright takedowns, child safety reports — we act quickly and keep a record. See our <a href="/copyright">Copyright &amp; DMCA</a> and <a href="/child-safety">Child Safety Standards</a> pages.</p>
 
         <h2>Where we are</h2>
-        <p>Readora is in active development. The Android app is being prepared for release on Google Play, and the web platform — including the Writer Studio and the administrative console — is already operating.</p>
+        <p>Inkwell is in active development. The Android app is being prepared for release on Google Play, and the web platform — including the Writer Studio and the administrative console — is already operating.</p>
         <p>If you find a problem, tell us. Bug reports from readers and writers shape the roadmap more than anything else.</p>
       </div>
     </div>

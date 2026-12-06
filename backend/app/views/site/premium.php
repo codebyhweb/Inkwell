@@ -1,7 +1,7 @@
 <section class="page-head">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Premium</div>
-    <h1>Readora Premium.</h1>
+    <h1>Inkwell Premium.</h1>
     <p>An optional tier for readers who want an uninterrupted experience. Reading, writing and commenting stay free — Premium adds convenience, not access to the catalogue.</p>
   </div>
 </section>
@@ -11,14 +11,14 @@
     <?php if (($monetizationOn ?? false) === false): ?>
       <div class="card" style="border-left:3px solid var(--gold);margin-bottom:26px">
         <h3 style="margin-bottom:8px">Premium is not available yet</h3>
-        <p>Readora is free to read and free to publish. There is no paid tier, no billing, and nothing on this page can be purchased. Any price you see on a third-party site claiming to be Readora is not ours.</p>
+        <p>Inkwell is free to read and free to publish. There is no paid tier, no billing, and nothing on this page can be purchased. Any price you see on a third-party site claiming to be Inkwell is not ours.</p>
       </div>
     <?php endif; ?>
     <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
       <div class="card">
         <h3>Free</h3>
         <p style="font-size:26px;font-family:Lora,serif;color:var(--ink);margin:10px 0 4px">No charge</p>
-        <p style="margin-bottom:16px">Everything currently available on Readora.</p>
+        <p style="margin-bottom:16px">Everything currently available on Inkwell.</p>
         <ul style="margin:0 0 0 20px;color:var(--muted);font-size:14px;line-height:1.9">
           <li>Unlimited reading</li>
           <li>Full library and lists</li>
@@ -63,7 +63,7 @@
   <div class="wrap">
     <div class="sect-head"><div class="kicker">Billing</div><h2>If and when Premium launches.</h2></div>
     <div class="faq">
-      <details open><summary>Will it be a subscription?</summary><p>Yes, most likely monthly. Annual pricing will be offered at a discount. Nothing is charged today — Payments are not enabled on Readora.</p></details>
+      <details open><summary>Will it be a subscription?</summary><p>Yes, most likely monthly. Annual pricing will be offered at a discount. Nothing is charged today — Payments are not enabled on Inkwell.</p></details>
       <details><summary>Can I cancel?</summary><p>Subscriptions will be cancellable at any time and remain active until the end of the paid period. See <a href="/refunds">Refunds &amp; Cancellation</a>.</p></details>
       <details><summary>Will my reading progress be affected?</summary><p>No. Progress, lists and follows are tied to your account, not to your subscription tier.</p></details>
     </div>

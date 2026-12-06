@@ -67,7 +67,7 @@ export function BlockedUsersScreen({ navigation }: Props) {
       ) : (
         <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.content}>
           <Text style={[styles.intro, { color: colors.muted, fontFamily: fonts.body }]}>
-            Blocked accounts cannot interact with you on Readora.
+            Blocked accounts cannot interact with you on Inkwell.
           </Text>
 
           {blocked.map((u) => (

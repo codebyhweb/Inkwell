@@ -27,9 +27,9 @@ class m0011_seed_writers
         $gradients = ['purple', 'coral', 'blue', 'green', 'rose', 'dark', 'amber', 'teal'];
 
         $writers = [
-            ['Ayo Balogun', 'ayobalogun@readora.test', 'A weaver of fantasy, sci-fi and epic worlds.'],
-            ['Zara Okafor', 'zaraokafor@readora.test', 'Romance, drama and stories of the heart.'],
-            ['Kai Mensah', 'kaimensah@readora.test', 'Mystery, thriller and midnight horror.'],
+            ['Ayo Balogun', 'ayobalogun@inkwell.test', 'A weaver of fantasy, sci-fi and epic worlds.'],
+            ['Zara Okafor', 'zaraokafor@inkwell.test', 'Romance, drama and stories of the heart.'],
+            ['Kai Mensah', 'kaimensah@inkwell.test', 'Mystery, thriller and midnight horror.'],
         ];
 
         $writerIds = [];
@@ -127,7 +127,7 @@ class m0011_seed_writers
     public function down(): void
     {
         $db = Application::$app->db;
-        $emails = ['ayobalogun@readora.test', 'zaraokafor@readora.test', 'kaimensah@readora.test'];
+        $emails = ['ayobalogun@inkwell.test', 'zaraokafor@inkwell.test', 'kaimensah@inkwell.test'];
         foreach ($emails as $email) {
             $stmt = $db->pdo->prepare('SELECT id FROM writers WHERE email = :e LIMIT 1');
             $stmt->execute([':e' => $email]);

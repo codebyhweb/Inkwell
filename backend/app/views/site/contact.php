@@ -13,42 +13,42 @@
         <div class="ico">◈</div>
         <h3>General support</h3>
         <p>Problems with your account, reading progress, or the app.</p>
-        <p style="margin-top:12px"><a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?>" style="color:var(--accent);font-weight:600"><?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?></a></p>
+        <p style="margin-top:12px"><a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?>" style="color:var(--accent);font-weight:600"><?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?></a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">Replies within two business days.</p>
       </div>
       <div class="card">
         <div class="ico">✦</div>
         <h3>Copyright &amp; takedowns</h3>
         <p>Notice of claimed infringement, counter-notices and rights questions.</p>
-        <p style="margin-top:12px"><a href="mailto:copyright@readora.app" style="color:var(--accent);font-weight:600">copyright@readora.app</a></p>
+        <p style="margin-top:12px"><a href="mailto:copyright@inkwell.app" style="color:var(--accent);font-weight:600">copyright@inkwell.app</a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">See the <a href="/copyright" style="color:var(--accent)">DMCA policy</a> first.</p>
       </div>
       <div class="card">
         <div class="ico">◐</div>
         <h3>Trust &amp; safety</h3>
         <p>Reports of harassment, impersonation, or content that breaks the guidelines.</p>
-        <p style="margin-top:12px"><a href="mailto:safety@readora.app" style="color:var(--accent);font-weight:600">safety@readora.app</a></p>
+        <p style="margin-top:12px"><a href="mailto:safety@inkwell.app" style="color:var(--accent);font-weight:600">safety@inkwell.app</a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">Child safety issues are prioritised.</p>
       </div>
       <div class="card">
         <div class="ico">✎</div>
         <h3>Writers</h3>
         <p>Publishing problems, analytics questions, and studio feedback.</p>
-        <p style="margin-top:12px"><a href="mailto:writers@readora.app" style="color:var(--accent);font-weight:600">writers@readora.app</a></p>
+        <p style="margin-top:12px"><a href="mailto:writers@inkwell.app" style="color:var(--accent);font-weight:600">writers@inkwell.app</a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">Include your story title if relevant.</p>
       </div>
       <div class="card">
         <div class="ico">◎</div>
         <h3>Privacy &amp; data</h3>
         <p>Data access requests, correction, deletion and privacy questions.</p>
-        <p style="margin-top:12px"><a href="mailto:privacy@readora.app" style="color:var(--accent);font-weight:600">privacy@readora.app</a></p>
+        <p style="margin-top:12px"><a href="mailto:privacy@inkwell.app" style="color:var(--accent);font-weight:600">privacy@inkwell.app</a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">See the <a href="/privacy" style="color:var(--accent)">Privacy Policy</a>.</p>
       </div>
       <div class="card">
         <div class="ico">◫</div>
         <h3>Press &amp; partnerships</h3>
         <p>Media enquiries, interviews and collaboration proposals.</p>
-        <p style="margin-top:12px"><a href="mailto:press@readora.app" style="color:var(--accent);font-weight:600">press@readora.app</a></p>
+        <p style="margin-top:12px"><a href="mailto:press@inkwell.app" style="color:var(--accent);font-weight:600">press@inkwell.app</a></p>
         <p style="font-size:12px;color:var(--muted);margin-top:6px">Assets on the <a href="/press" style="color:var(--accent)">press page</a>.</p>
       </div>
     </div>
@@ -76,7 +76,7 @@
         </div>
 
         <h2>Postal address</h2>
-        <p>Readora<br>Attn: Legal &amp; Trust<br>Email is the fastest route for all enquiries.</p>
+        <p>Inkwell<br>Attn: Legal &amp; Trust<br>Email is the fastest route for all enquiries.</p>
       </div>
     </div>
   </div>

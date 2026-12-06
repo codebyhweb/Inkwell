@@ -10,7 +10,7 @@ class m0015_seed_comments
     {
         $db = Application::$app->db->pdo;
 
-        $readerId = (int) $db->query("SELECT id FROM readers WHERE email = 'amara@readora.test' LIMIT 1")->fetchColumn();
+        $readerId = (int) $db->query("SELECT id FROM readers WHERE email = 'amara@inkwell.test' LIMIT 1")->fetchColumn();
         if (!$readerId) {
             return;
         }

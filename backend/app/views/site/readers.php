@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / For Readers</div>
     <h1>A library that keeps up with you.</h1>
-    <p>Readora was built around a simple idea: the best reading app is the one that gets out of the way. No pop-ups, no autoplay, no feed engineered to keep you scrolling past midnight.</p>
+    <p>Inkwell was built around a simple idea: the best reading app is the one that gets out of the way. No pop-ups, no autoplay, no feed engineered to keep you scrolling past midnight.</p>
   </div>
 </section>
 
@@ -17,7 +17,7 @@
         </div>
         <h2 class="serif" style="font-size:32px;letter-spacing:-.6px;line-height:1.25;margin-bottom:16px">Your place is always where you left it.</h2>
         <p style="color:var(--muted);font-size:15.5px;line-height:1.75;margin-bottom:14px">
-          Open a story on your phone on the bus, then continue on a laptop at home. Readora records the chapter and the exact percentage into your account, so the reader always resumes in the right spot.
+          Open a story on your phone on the bus, then continue on a laptop at home. Inkwell records the chapter and the exact percentage into your account, so the reader always resumes in the right spot.
         </p>
         <p style="color:var(--muted);font-size:15.5px;line-height:1.75">
           Progress only ever moves forward — if you skip back to re-read a scene, your place is not overwritten.
@@ -59,7 +59,7 @@
     <div class="sect-head">
       <div class="kicker">Reading goals</div>
       <h2>Gentle streaks, not guilt trips.</h2>
-      <p>Set a daily reading target in minutes and Readora tracks it quietly. Streaks break without a notification shaming you, and come back the moment you read again.</p>
+      <p>Set a daily reading target in minutes and Inkwell tracks it quietly. Streaks break without a notification shaming you, and come back the moment you read again.</p>
     </div>
     <div class="cards">
       <div class="card"><div class="ico">◎</div><h3>Daily target</h3><p>Anywhere from 5 to 600 minutes a day. Adjust it whenever life changes.</p></div>

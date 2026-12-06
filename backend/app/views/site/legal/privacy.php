@@ -31,7 +31,7 @@ $legalNav = [
       </div>
 
       <h2 id="who">Who we are</h2>
-      <p>Readora ("we", "us") operates the Readora website and the Readora Android application. For any privacy question, contact <a href="mailto:privacy@readora.app">privacy@readora.app</a>. We are the data controller for the personal data described in this policy.</p>
+      <p>Inkwell ("we", "us") operates the Inkwell website and the Inkwell Android application. For any privacy question, contact <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a>. We are the data controller for the personal data described in this policy.</p>
 
       <h2 id="collect">What we collect</h2>
       <h3>Information you give us</h3>
@@ -89,7 +89,7 @@ $legalNav = [
       <p>Moderation records and audit logs are retained for up to three years, because they document decisions that may need to be reviewed or defended.</p>
 
       <h2 id="rights">Your rights</h2>
-      <p>Depending on where you live, you may have the right to access your data, correct it, delete it, restrict how it is used, object to processing, or receive it in a portable format. To exercise any of these, email <a href="mailto:privacy@readora.app">privacy@readora.app</a>.</p>
+      <p>Depending on where you live, you may have the right to access your data, correct it, delete it, restrict how it is used, object to processing, or receive it in a portable format. To exercise any of these, email <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a>.</p>
       <p>You can delete most data yourself without contacting us: individual comments, reviews, lists, stories and your whole account. See <a href="/data-deletion">Data Deletion</a>.</p>
 
       <h2 id="security">Security</h2>
@@ -97,7 +97,7 @@ $legalNav = [
       <p>No system is perfectly secure. If we become aware of a breach affecting your personal data, we will notify you and the relevant authority as required by law.</p>
 
       <h2 id="children">Children</h2>
-      <p>Readora is not directed at children under 13. We do not knowingly collect personal data from a child under 13. If you believe a child has created an account, contact <a href="mailto:privacy@readora.app">privacy@readora.app</a> and we will remove it. Accounts belonging to users under the age of majority are subject to the additional protections described in our <a href="/child-safety">Child Safety Standards</a>.</p>
+      <p>Inkwell is not directed at children under 13. We do not knowingly collect personal data from a child under 13. If you believe a child has created an account, contact <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a> and we will remove it. Accounts belonging to users under the age of majority are subject to the additional protections described in our <a href="/child-safety">Child Safety Standards</a>.</p>
 
       <h2 id="transfers">International transfers</h2>
       <p>Our infrastructure may store data in countries other than yours. Where data leaves a region with stricter protections, we rely on appropriate safeguards such as standard contractual clauses.</p>
@@ -106,7 +106,7 @@ $legalNav = [
       <p>If we make a material change, we will notify you in the app or by email at least 14 days before it takes effect. The date at the top of this page always reflects the current version.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>Privacy questions: <a href="mailto:privacy@readora.app">privacy@readora.app</a><br>General support: <a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?>"><?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?></a></p>
+      <p>Privacy questions: <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a><br>General support: <a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?>"><?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?></a></p>
     </div>
   </div>
 </div>

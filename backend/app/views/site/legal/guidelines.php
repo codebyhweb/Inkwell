@@ -10,7 +10,7 @@ $legalNav = [
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Legal / Community Guidelines</div>
     <h1>Community Guidelines</h1>
-    <p>Readora is a place to read and to publish. These rules keep it usable for everyone, including people who disagree with you.</p>
+    <p>Inkwell is a place to read and to publish. These rules keep it usable for everyone, including people who disagree with you.</p>
     <div class="updated">Last updated: <?= htmlspecialchars($updated ?? '26 October 2026') ?></div>
   </div>
 </section>
@@ -31,7 +31,7 @@ $legalNav = [
       </div>
 
       <h2 id="fiction">Fiction is allowed to be difficult</h2>
-      <p>Readora hosts fiction. Fiction can describe violence, cruelty, addiction, grief, unhealthy relationships and moral failure. Depicting something is not the same as endorsing it, and we do not remove a story merely because its subject matter is uncomfortable.</p>
+      <p>Inkwell hosts fiction. Fiction can describe violence, cruelty, addiction, grief, unhealthy relationships and moral failure. Depicting something is not the same as endorsing it, and we do not remove a story merely because its subject matter is uncomfortable.</p>
       <p>What matters is how it is presented. Every story carries a content rating and tags describing tone and content. A story with difficult material must be rated for the right audience and tagged so readers can choose.</p>
 
       <h2 id="not-allowed">Not allowed, regardless of framing</h2>
@@ -42,7 +42,7 @@ $legalNav = [
         <li><strong>Real-person harassment.</strong> Posting content designed to expose, intimidate or coordinate against a named individual.</li>
         <li><strong>Private information.</strong> Sharing someone's address, phone number, workplace or family details without their consent.</li>
         <li><strong>Illegal activity.</strong> Selling illegal goods, distributing pirated material, or running scams.</li>
-        <li><strong>Impersonation.</strong> Pretending to be a specific person, an author you are not, or a member of the Readora team.</li>
+        <li><strong>Impersonation.</strong> Pretending to be a specific person, an author you are not, or a member of the Inkwell team.</li>
       </ul>
 
       <h2 id="comments">Comments, reviews and replies</h2>
@@ -58,7 +58,7 @@ $legalNav = [
       <p>Every story must be rated for its intended audience. The rating you choose affects who sees it and which filters hide it. Deliberately under-rating a story to reach a wider audience is a violation — and the most common reason content gets removed after publication.</p>
 
       <h2 id="copyright">Copyright</h2>
-      <p>Only publish work you wrote or have permission to publish, including cover images and fonts. If your work has been copied onto Readora, use the process in our <a href="/copyright">Copyright &amp; DMCA Policy</a>.</p>
+      <p>Only publish work you wrote or have permission to publish, including cover images and fonts. If your work has been copied onto Inkwell, use the process in our <a href="/copyright">Copyright &amp; DMCA Policy</a>.</p>
 
       <h2 id="reporting">Reporting</h2>
       <p>Every story, chapter, comment, review and profile has a report option. Reports enter a queue and move through these statuses:</p>
@@ -79,13 +79,13 @@ $legalNav = [
         <li><strong>Suspension</strong> for continued or deliberate breaches. Suspended accounts cannot read, comment or publish.</li>
         <li><strong>Permanent termination</strong> for severe breaches, repeat infringement, or any child safety violation.</li>
       </ul>
-      <p>Moderators record the reason for each action. If you think a decision was wrong, reply to the notice or email <a href="mailto:safety@readora.app">safety@readora.app</a>; where staffing allows, a different moderator reviews the appeal.</p>
+      <p>Moderators record the reason for each action. If you think a decision was wrong, reply to the notice or email <a href="mailto:safety@inkwell.app">safety@inkwell.app</a>; where staffing allows, a different moderator reviews the appeal.</p>
 
       <h2 id="appeals">Appeals</h2>
       <p>Include the content reference, what decision you are appealing, and the specific point you think was wrong. "It was unfair" is not appealable; "the passage describes a fictional war and does not instruct anyone" is.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>Safety team: <a href="mailto:safety@readora.app">safety@readora.app</a></p>
+      <p>Safety team: <a href="mailto:safety@inkwell.app">safety@inkwell.app</a></p>
     </div>
   </div>
 </div>

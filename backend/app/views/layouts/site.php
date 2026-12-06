@@ -277,7 +277,7 @@ body.nav-open .nav-scrim{display:block}
 <header class="site">
   <div class="wrap bar">
     <button class="menu-toggle" type="button" aria-label="Open menu" onclick="document.body.classList.add('nav-open')">&#9776;</button>
-    <a class="brand" href="/">Readora<span>.</span></a>
+    <a class="brand" href="/">Inkwell<span>.</span></a>
     <nav class="mainnav" id="mainnav">
       <?php foreach ($primaryNav as $path => $label): ?><?= $link($path, $label) ?><?php endforeach; ?>
       <div style="flex:1"></div>
@@ -299,7 +299,7 @@ body.nav-open .nav-scrim{display:block}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <div class="brand">Readora<span style="color:var(--accent)">.</span></div>
+        <div class="brand">Inkwell<span style="color:var(--accent)">.</span></div>
         <p><?= htmlspecialchars($description ?? '') ?></p>
       </div>
       <div class="foot-col">
@@ -321,7 +321,7 @@ body.nav-open .nav-scrim{display:block}
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <?= date('Y') ?> Readora. All rights reserved. Stories remain the property of their authors.</span>
+      <span>© <?= date('Y') ?> Inkwell. All rights reserved. Stories remain the property of their authors.</span>
       <div class="socials">
         <a href="/blog" title="Journal">J</a>
         <a href="/community" title="Community">C</a>

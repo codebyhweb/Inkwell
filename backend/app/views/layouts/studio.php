@@ -14,7 +14,7 @@ $here = rtrim(parse_url($_SERVER['REQUEST_URI'] ?? '/studio', PHP_URL_PATH) ?: '
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Writer Studio — Readora</title>
+<title>Writer Studio — Inkwell</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -161,13 +161,13 @@ textarea{resize:vertical;min-height:110px;line-height:1.6}
 <body>
 <div class="topbar">
   <button class="burger" type="button" aria-label="Open menu" onclick="document.body.classList.add('nav-open')"><i></i><i></i><i></i></button>
-  <div class="tb-brand">Readora</div>
+  <div class="tb-brand">Inkwell</div>
 </div>
 <div class="scrim" onclick="document.body.classList.remove('nav-open')"></div>
 <div class="shell">
   <aside class="side">
     <div class="side-head">
-      <div class="brand">Readora<small>Writer Studio</small></div>
+      <div class="brand">Inkwell<small>Writer Studio</small></div>
       <button class="side-close" type="button" aria-label="Close menu" onclick="document.body.classList.remove('nav-open')">&times;</button>
     </div>
     <?php foreach ($nav as $path => $label): ?>

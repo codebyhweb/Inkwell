@@ -10,7 +10,7 @@ $legalNav = [
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Legal / Content Policy</div>
     <h1>Content Policy</h1>
-    <p>What can be published on Readora, how content is rated, and what has to be removed.</p>
+    <p>What can be published on Inkwell, how content is rated, and what has to be removed.</p>
     <div class="updated">Last updated: <?= htmlspecialchars($updated ?? '26 October 2026') ?></div>
   </div>
 </section>
@@ -26,10 +26,10 @@ $legalNav = [
     </aside>
     <div class="prose">
       <h2 id="scope">What this policy covers</h2>
-      <p>This policy applies to everything published on Readora: story titles and descriptions, chapters, cover images, comments, reviews, replies, reading list names and descriptions, and profile text and avatars.</p>
+      <p>This policy applies to everything published on Inkwell: story titles and descriptions, chapters, cover images, comments, reviews, replies, reading list names and descriptions, and profile text and avatars.</p>
 
       <h2 id="welcome">What is welcome</h2>
-      <p>Readora exists for fiction and narrative nonfiction. We want original, ambitious, unpolished, strange and difficult work. In practice that means we are broad in what we accept:</p>
+      <p>Inkwell exists for fiction and narrative nonfiction. We want original, ambitious, unpolished, strange and difficult work. In practice that means we are broad in what we accept:</p>
       <ul>
         <li>All genres, including literary fiction, genre fiction, poetry, essays and serialised work in progress.</li>
         <li>Difficult themes handled with craft: violence, grief, addiction, mental illness, abuse, moral ambiguity.</li>
@@ -60,7 +60,7 @@ $legalNav = [
         <li><strong>Non-consensual intimate imagery.</strong> Real or generated, of a real person.</li>
         <li><strong>Targeted harassment.</strong> Content whose primary purpose is to harm a specific real person.</li>
         <li><strong>Private information.</strong> Addresses, phone numbers, workplace details, family members' details.</li>
-        <li><strong>Impersonation.</strong> Passing yourself off as another author, a public figure, or Readora staff.</li>
+        <li><strong>Impersonation.</strong> Passing yourself off as another author, a public figure, or Inkwell staff.</li>
         <li><strong>Spam and manipulation.</strong> Bulk promotional content, coordinated rating manipulation, or SEO farms.</li>
       </ul>
 
@@ -71,17 +71,17 @@ $legalNav = [
       <p>You may use writing tools as part of your process. You remain fully responsible for the accuracy, originality and rights compliance of everything you publish, and you may not present another author's work as your own by laundering it through a tool.</p>
 
       <h2 id="policy-workflow">How publication and moderation interact</h2>
-      <p>By default, Readora publishes directly and moderates afterwards. This is a deliberate choice: it means new writers are not stuck waiting for approval, and it means readers and moderators flag problems rather than a pre-screen catch everything.</p>
+      <p>By default, Inkwell publishes directly and moderates afterwards. This is a deliberate choice: it means new writers are not stuck waiting for approval, and it means readers and moderators flag problems rather than a pre-screen catch everything.</p>
       <p>Administrators can switch the platform to a review-before-publication policy. Under that policy, new stories wait for a moderator's decision before they appear in the catalogue. You will see the current policy stated on the story management pages.</p>
 
       <h2 id="removal">Removal and records</h2>
       <p>When content is removed, the decision records the moderator, the timestamp, the reason and the specific content affected. If your story is removed, you receive a note explaining which rule was applied.</p>
 
       <h2 id="appeal">Appealing a removal</h2>
-      <p>Reply to the removal notice or email <a href="mailto:safety@readora.app">safety@readora.app</a> with the story or chapter reference and the specific point you are contesting. Editing the content to comply is usually faster than appealing.</p>
+      <p>Reply to the removal notice or email <a href="mailto:safety@inkwell.app">safety@inkwell.app</a> with the story or chapter reference and the specific point you are contesting. Editing the content to comply is usually faster than appealing.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>Content questions: <a href="mailto:safety@readora.app">safety@readora.app</a></p>
+      <p>Content questions: <a href="mailto:safety@inkwell.app">safety@inkwell.app</a></p>
     </div>
   </div>
 </div>

@@ -14,7 +14,7 @@ $f = $featured ?? [];
       <span class="eyebrow">Now on Android</span>
       <h1>Every story begins <em>somewhere.</em></h1>
       <p class="lead">
-        Readora is a home for serialised fiction. Follow stories chapter by chapter, keep a library
+        Inkwell is a home for serialised fiction. Follow stories chapter by chapter, keep a library
         that syncs across devices, and publish your own work to readers who are actually waiting.
       </p>
       <div class="hero-cta">
@@ -60,7 +60,7 @@ $f = $featured ?? [];
 <section class="band alt">
   <div class="wrap">
     <div class="sect-head">
-      <div class="kicker">Why Readora</div>
+      <div class="kicker">Why Inkwell</div>
       <h2>A reading app that respects your time and your attention.</h2>
       <p>No infinite scroll designed to trap you. Just a clean reader, a library that remembers where you stopped, and writers who publish on their own schedule.</p>
     </div>
@@ -93,7 +93,7 @@ $f = $featured ?? [];
       <div class="card">
         <div class="ico">◎</div>
         <h3>Own your work</h3>
-        <p>You keep the copyright to everything you publish. Readora holds a licence to display it and nothing more.</p>
+        <p>You keep the copyright to everything you publish. Inkwell holds a licence to display it and nothing more.</p>
       </div>
     </div>
   </div>
@@ -152,7 +152,7 @@ $f = $featured ?? [];
           <div class="cv"><?= htmlspecialchars((string) $b['title']) ?></div>
           <div class="bd">
             <b><?= htmlspecialchars((string) $b['title']) ?></b>
-            <small><?= htmlspecialchars((string) ($b['writer_name'] ?? 'Readora')) ?> · <?= (int) ($b['chapter_count'] ?? 0) ?> chapters</small>
+            <small><?= htmlspecialchars((string) ($b['writer_name'] ?? 'Inkwell')) ?> · <?= (int) ($b['chapter_count'] ?? 0) ?> chapters</small>
           </div>
         </a>
       <?php endforeach; ?>
@@ -197,7 +197,7 @@ $f = $featured ?? [];
     </div>
     <div class="faq">
       <details open>
-        <summary>Is Readora free?</summary>
+        <summary>Is Inkwell free?</summary>
         <p>Yes. Reading, publishing, commenting and building lists are free. A Premium tier is planned for ad-free reading and early chapter access, but nothing that exists today will move behind it.</p>
       </details>
       <details>
@@ -206,7 +206,7 @@ $f = $featured ?? [];
       </details>
       <details>
         <summary>Who owns the stories I publish?</summary>
-        <p>You do. Publishing on Readora grants us a non-exclusive licence to display, store and distribute your work on the platform. You can unpublish or delete it at any time and the licence ends.</p>
+        <p>You do. Publishing on Inkwell grants us a non-exclusive licence to display, store and distribute your work on the platform. You can unpublish or delete it at any time and the licence ends.</p>
       </details>
       <details>
         <summary>Which devices are supported?</summary>
@@ -225,7 +225,7 @@ $f = $featured ?? [];
     <div class="cta-band">
       <div>
         <h2>Your next favourite story is one tap away.</h2>
-        <p>Join the readers and writers already building Readora's library.</p>
+        <p>Join the readers and writers already building Inkwell's library.</p>
       </div>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
         <a class="btn" href="/mobile">Get the app</a>

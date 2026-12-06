@@ -10,7 +10,7 @@ $legalNav = [
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Legal / Child Safety</div>
     <h1>Child Safety Standards</h1>
-    <p>Readora's published standards against child sexual abuse and exploitation (CSAE). This page also satisfies the child safety standards requirement for apps distributed on Google Play.</p>
+    <p>Inkwell's published standards against child sexual abuse and exploitation (CSAE). This page also satisfies the child safety standards requirement for apps distributed on Google Play.</p>
     <div class="updated">Last updated: <?= htmlspecialchars($updated ?? '26 October 2026') ?></div>
   </div>
 </section>
@@ -27,7 +27,7 @@ $legalNav = [
     <div class="prose">
       <h2 id="commitment">Our commitment</h2>
       <div class="callout">
-        <p>Readora has zero tolerance for child sexual abuse material (CSAM) and for any content that sexualises minors. Content of this kind is removed immediately, the account is terminated permanently, and the matter is reported to the appropriate authorities. There is no warning step and no appeal.</p>
+        <p>Inkwell has zero tolerance for child sexual abuse material (CSAM) and for any content that sexualises minors. Content of this kind is removed immediately, the account is terminated permanently, and the matter is reported to the appropriate authorities. There is no warning step and no appeal.</p>
       </div>
 
       <h2 id="prohibited">What is prohibited</h2>
@@ -41,14 +41,14 @@ $legalNav = [
       <p>Fictional framing is not a defence. Age-ambiguous characters presented in a sexual context are treated as a violation.</p>
 
       <h2 id="age-minimum">Minimum age and age assurance</h2>
-      <p>You must be at least 13 years old to create a Readora account. Stories rated Mature or Explicit are intended for users aged 17 and above, and the catalogue can be filtered by age rating.</p>
+      <p>You must be at least 13 years old to create a Inkwell account. Stories rated Mature or Explicit are intended for users aged 17 and above, and the catalogue can be filtered by age rating.</p>
       <p>Where the law in a jurisdiction requires a higher minimum age or verified parental consent, that requirement applies. We may remove accounts that we have reason to believe belong to underage users.</p>
 
       <h2 id="reporting">How to report a child safety issue</h2>
       <p>Report immediately by either route:</p>
       <ul>
         <li>Use the in-app report option on the story, chapter, comment or profile, selecting the closest available reason and stating clearly that the report concerns child safety.</li>
-        <li>Email <a href="mailto:safety@readora.app">safety@readora.app</a> with the subject line "CHILD SAFETY" and include the URL of the content.</li>
+        <li>Email <a href="mailto:safety@inkwell.app">safety@inkwell.app</a> with the subject line "CHILD SAFETY" and include the URL of the content.</li>
       </ul>
       <p>Do not download, forward or screenshot the material. Send us the location, not the content.</p>
 
@@ -70,14 +70,14 @@ $legalNav = [
       </ul>
 
       <h2 id="compliance">Legal compliance contacts</h2>
-      <p>Readora designates a child safety point of contact responsible for compliance with child safety obligations:</p>
+      <p>Inkwell designates a child safety point of contact responsible for compliance with child safety obligations:</p>
       <p><strong>Child Safety Point of Contact</strong><br>
-      Email: <a href="mailto:childsafety@readora.app">childsafety@readora.app</a><br>
-      Escalation: <a href="mailto:safety@readora.app">safety@readora.app</a></p>
+      Email: <a href="mailto:childsafety@inkwell.app">childsafety@inkwell.app</a><br>
+      Escalation: <a href="mailto:safety@inkwell.app">safety@inkwell.app</a></p>
       <p>We respond to law enforcement requests through this contact and cooperate with investigations to the extent required by law.</p>
 
       <h2 id="parents">For parents and guardians</h2>
-      <p>If you believe your child has created an account, or that your child's image or details have been posted, email <a href="mailto:childsafety@readora.app">childsafety@readora.app</a>. You do not need your child's password; we will verify your relationship in another way and act as a priority.</p>
+      <p>If you believe your child has created an account, or that your child's image or details have been posted, email <a href="mailto:childsafety@inkwell.app">childsafety@inkwell.app</a>. You do not need your child's password; we will verify your relationship in another way and act as a priority.</p>
 
       <h2 id="review">Review</h2>
       <p>These standards are reviewed at least annually and whenever a relevant law or platform requirement changes.</p>

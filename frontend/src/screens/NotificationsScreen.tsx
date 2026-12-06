@@ -37,9 +37,9 @@ function titleFor(n: AppNotification): string {
     case 'badge_earned':
       return `You earned the ${d.badge_name ?? 'new'} badge`;
     case 'premium':
-      return 'Readora Premium is live';
+      return 'Inkwell Premium is live';
     case 'welcome':
-      return 'Welcome to Readora';
+      return 'Welcome to Inkwell';
     default:
       return 'New update';
   }

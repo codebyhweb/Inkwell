@@ -1,4 +1,4 @@
-# Readora
+# Inkwell
 
 > Read, write, publish and monetize stories — mobile-first.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-Readora is a publishing platform for novels, short stories, poems and serialised fiction. Writers publish
+Inkwell is a publishing platform for novels, short stories, poems and serialised fiction. Writers publish
 chapter by chapter, readers follow works and get reading lists, and the backend handles payouts.
 The backend is a dependency-free PHP application; the client is a React Native app.
 
@@ -29,7 +29,7 @@ The backend is a dependency-free PHP application; the client is a React Native a
 ## Project Structure
 
 ```
-readora/
+inkwell/
 ├── `frontend/` — Expo React Native client
 ├── `backend/` — PHP API, migrations and seeders
 ├── `docs/` — product and moderation rules
@@ -38,7 +38,7 @@ readora/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/readora
+git clone https://github.com/codebyhweb/inkwell
 ```
 
 ```

@@ -7,9 +7,9 @@ use core\Application;
 class m0021_seed_admin_data
 {
     private const SETTINGS = [
-        ['site_name', 'Readora', 'general', 'string', 1],
+        ['site_name', 'Inkwell', 'general', 'string', 1],
         ['site_tagline', 'Every Story Begins Here', 'general', 'string', 1],
-        ['support_email', 'support@readora.test', 'general', 'string', 1],
+        ['support_email', 'support@inkwell.test', 'general', 'string', 1],
         ['content_review_required', '1', 'moderation', 'bool', 0],
         ['auto_approve_writers', '0', 'moderation', 'bool', 0],
         ['max_chapters_free', '10', 'content', 'int', 0],
@@ -52,7 +52,7 @@ class m0021_seed_admin_data
             return;
         }
 
-        $reporter = (int) $db->query("SELECT id FROM readers WHERE email = 'linh@readora.test' LIMIT 1")->fetchColumn();
+        $reporter = (int) $db->query("SELECT id FROM readers WHERE email = 'linh@inkwell.test' LIMIT 1")->fetchColumn();
         $admin = (int) $db->query("SELECT id FROM admins ORDER BY id LIMIT 1")->fetchColumn();
 
         $story = function (string $title) use ($db): ?int {

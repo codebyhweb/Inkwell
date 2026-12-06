@@ -55,28 +55,28 @@ class PageController extends SiteController
     public function mobile(): never
     {
         $this->page('mobile', [
-            'title' => 'Get the Readora app',
+            'title' => 'Get the Inkwell app',
         ]);
     }
 
     public function premium(): never
     {
         $this->page('premium', [
-            'title' => 'Readora Premium',
+            'title' => 'Inkwell Premium',
         ]);
     }
 
     public function about(): never
     {
         $this->page('about', [
-            'title' => 'About Readora',
+            'title' => 'About Inkwell',
         ]);
     }
 
     public function careers(): never
     {
         $this->page('careers', [
-            'title' => 'Careers at Readora',
+            'title' => 'Careers at Inkwell',
         ]);
     }
 
@@ -90,7 +90,7 @@ class PageController extends SiteController
     public function blog(): never
     {
         $this->page('blog', [
-            'title' => 'The Readora Journal',
+            'title' => 'The Inkwell Journal',
         ]);
     }
 

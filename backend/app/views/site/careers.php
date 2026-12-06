@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Careers</div>
     <h1>Build the reading app you actually want to use.</h1>
-    <p>Readora is a small team. We hire slowly, we ship deliberately, and we care more about how a reading session feels than about growth loops.</p>
+    <p>Inkwell is a small team. We hire slowly, we ship deliberately, and we care more about how a reading session feels than about growth loops.</p>
   </div>
 </section>
 
@@ -33,25 +33,25 @@
         <h3>Backend Engineer — PHP / MySQL</h3>
         <p style="margin-bottom:10px">Full time · Remote</p>
         <p>Work on the reader API, Writer Studio and the administrative console. You will care about query performance, correct moderation state machines and clean migrations.</p>
-        <a class="btn ghost sm" href="mailto:careers@readora.app?subject=Backend%20Engineer" style="margin-top:16px">Apply by email</a>
+        <a class="btn ghost sm" href="mailto:careers@inkwell.app?subject=Backend%20Engineer" style="margin-top:16px">Apply by email</a>
       </div>
       <div class="card">
         <h3>React Native Engineer</h3>
         <p style="margin-bottom:10px">Full time · Remote</p>
         <p>Own the Android app: the reader interface, offline caching, sync correctness and the sections of the app that are hardest to get right — the ones nobody notices when they work.</p>
-        <a class="btn ghost sm" href="mailto:careers@readora.app?subject=React%20Native%20Engineer" style="margin-top:16px">Apply by email</a>
+        <a class="btn ghost sm" href="mailto:careers@inkwell.app?subject=React%20Native%20Engineer" style="margin-top:16px">Apply by email</a>
       </div>
       <div class="card">
         <h3>Community Moderator</h3>
         <p style="margin-bottom:10px">Part time · Remote</p>
         <p>Review reports, apply the guidelines consistently, and write clear decisions. You will need judgement, patience and the ability to say no without escalating.</p>
-        <a class="btn ghost sm" href="mailto:careers@readora.app?subject=Community%20Moderator" style="margin-top:16px">Apply by email</a>
+        <a class="btn ghost sm" href="mailto:careers@inkwell.app?subject=Community%20Moderator" style="margin-top:16px">Apply by email</a>
       </div>
       <div class="card">
         <h3>Editorial Curator</h3>
         <p style="margin-bottom:10px">Contract · Remote</p>
         <p>Build genre shelves, write collection descriptions, and help surface good stories that the trending list misses.</p>
-        <a class="btn ghost sm" href="mailto:careers@readora.app?subject=Editorial%20Curator" style="margin-top:16px">Apply by email</a>
+        <a class="btn ghost sm" href="mailto:careers@inkwell.app?subject=Editorial%20Curator" style="margin-top:16px">Apply by email</a>
       </div>
     </div>
   </div>
@@ -73,7 +73,7 @@
   <div class="wrap">
     <div class="cta-band">
       <div><h2>Nothing open that fits?</h2><p>Send a speculative application anyway. We keep good notes.</p></div>
-      <div><a class="btn" href="mailto:careers@readora.app">Email careers@readora.app</a></div>
+      <div><a class="btn" href="mailto:careers@inkwell.app">Email careers@inkwell.app</a></div>
     </div>
   </div>
 </section>

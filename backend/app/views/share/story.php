@@ -24,7 +24,7 @@ $storyUrl = htmlspecialchars($meta['url']);
         <div class="stat"><b><?= htmlspecialchars($story['reading_time']) ?></b><span>Read time</span></div>
       </div>
       <div class="share-bar">
-        <a class="btn" href="/">Read on Readora</a>
+        <a class="btn" href="/">Read on Inkwell</a>
         <button class="btn ghost" type="button" data-copy="<?= $storyUrl ?>">Copy link</button>
         <button class="btn ghost" type="button" data-native-share data-url="<?= $storyUrl ?>" data-title="<?= htmlspecialchars($story['title']) ?>">Share</button>
       </div>

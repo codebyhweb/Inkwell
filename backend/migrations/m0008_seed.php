@@ -141,8 +141,8 @@ class m0008_seed
     {
         $this->insert($db, 'admins', [
             'uuid' => $this->uuid(),
-            'name' => 'Readora Admin',
-            'email' => 'admin@readora.test',
+            'name' => 'Inkwell Admin',
+            'email' => 'admin@inkwell.test',
             'password' => password_hash(self::DEMO_PASSWORD, PASSWORD_DEFAULT),
             'permissions' => json_encode(['*']),
             'status' => 'active',
@@ -164,13 +164,13 @@ class m0008_seed
 
         $ids = [];
         foreach ($writers as $i => [$penName, $work]) {
-            $email = strtolower(str_replace(['.', ' '], '', $penName)) . '@readora.test';
+            $email = strtolower(str_replace(['.', ' '], '', $penName)) . '@inkwell.test';
             $id = $this->insert($db, 'writers', [
                 'uuid' => $this->uuid(),
                 'pen_name' => $penName,
                 'email' => $email,
                 'password' => password_hash(self::DEMO_PASSWORD, PASSWORD_DEFAULT),
-                'bio' => "$penName is a storyteller on Readora, known for $work.",
+                'bio' => "$penName is a storyteller on Inkwell, known for $work.",
                 'verified' => $i < 4 ? 1 : 0,
                 'status' => 'active',
                 'payout_enabled' => 1,
@@ -187,7 +187,7 @@ class m0008_seed
         return $this->insert($db, 'readers', [
             'uuid' => $this->uuid(),
             'username' => 'amara',
-            'email' => 'amara@readora.test',
+            'email' => 'amara@inkwell.test',
             'password' => password_hash(self::DEMO_PASSWORD, PASSWORD_DEFAULT),
             'bio' => 'Fantasy & romance reader. 100+ books and counting. 📚',
             'xp' => 2740,
@@ -278,7 +278,7 @@ class m0008_seed
                 'language_id' => 1,
                 'title' => $s['title'],
                 'subtitle' => $s['blurb'],
-                'description' => $s['blurb'] . ' Now a Readora original, with new chapters every week.',
+                'description' => $s['blurb'] . ' Now a Inkwell original, with new chapters every week.',
                 'cover' => $s['cover'],
                 'status' => 'published',
                 'completion_status' => $s['completed'] ? 'completed' : 'ongoing',

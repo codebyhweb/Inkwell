@@ -10,7 +10,7 @@ import {
 } from '../services/api';
 import { deleteItem, getItem, setItem } from './storage';
 
-const STORAGE_KEY = 'readora.auth';
+const STORAGE_KEY = 'inkwell.auth';
 
 interface AuthState {
   status: 'loading' | 'signedOut' | 'signedIn';

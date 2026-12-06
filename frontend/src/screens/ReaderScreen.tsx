@@ -39,7 +39,7 @@ type Props = NativeStackScreenProps<RootStackParamList, 'Reader'>;
 
 const MIN_SIZE = 14;
 const MAX_SIZE = 30;
-const PREFS_KEY = 'readora.reader.prefs';
+const PREFS_KEY = 'inkwell.reader.prefs';
 
 const MARGIN_GUTTER: Record<ReaderPrefs['margin'], number> = {
   compact: 16,
@@ -93,7 +93,7 @@ function minutesLeft(pct: number, readingTime: string): number {
 }
 
 function positionKey(storyUuid: string): string {
-  return `readora.pos.${storyUuid}`;
+  return `inkwell.pos.${storyUuid}`;
 }
 
 export function ReaderScreen({ route, navigation }: Props) {

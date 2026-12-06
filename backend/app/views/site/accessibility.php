@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Accessibility</div>
     <h1>Accessibility statement.</h1>
-    <p>Readora aims to meet WCAG 2.2 at Level AA across the reading experience and the Writer Studio. This page states where we stand and how to report a barrier.</p>
+    <p>Inkwell aims to meet WCAG 2.2 at Level AA across the reading experience and the Writer Studio. This page states where we stand and how to report a barrier.</p>
     <div class="updated">Last reviewed: 26 October 2026</div>
   </div>
 </section>
@@ -36,7 +36,7 @@
         <p>The web experience is tested with the current versions of VoiceOver, NVDA and TalkBack. The Android app is built on standard platform controls so that OS-level accessibility settings — font scaling, high contrast, and screen readers — apply as expected.</p>
 
         <h2>Requesting a change</h2>
-        <p>If something is difficult or impossible for you to use, tell us. Include the page or feature, the assistive technology you use, and what happened. Email <a href="mailto:access@readora.app">access@readora.app</a> and we will respond within five business days with a plan or an explanation.</p>
+        <p>If something is difficult or impossible for you to use, tell us. Include the page or feature, the assistive technology you use, and what happened. Email <a href="mailto:access@inkwell.app">access@inkwell.app</a> and we will respond within five business days with a plan or an explanation.</p>
 
         <div class="callout">
           <p><strong>Need a document in another format?</strong> Any of our policy pages can be provided as plain text or accessible PDF on request.</p>
@@ -53,7 +53,7 @@
   <div class="wrap">
     <div class="cta-band">
       <div><h2>Found a barrier?</h2><p>Report it and we will log it, fix it, or tell you honestly why we cannot.</p></div>
-      <div><a class="btn" href="mailto:access@readora.app">Email access@readora.app</a></div>
+      <div><a class="btn" href="mailto:access@inkwell.app">Email access@inkwell.app</a></div>
     </div>
   </div>
 </section>

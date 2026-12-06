@@ -107,7 +107,7 @@ class m0018_seed_challenges
 
     private function joinDemoReaders(\PDO $db, string $now): void
     {
-        $readers = $db->query("SELECT id FROM readers WHERE email = 'amara@readora.test' LIMIT 1")->fetchColumn();
+        $readers = $db->query("SELECT id FROM readers WHERE email = 'amara@inkwell.test' LIMIT 1")->fetchColumn();
         if (!$readers) {
             return;
         }

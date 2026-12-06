@@ -10,7 +10,7 @@ $legalNav = [
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Legal / Refunds &amp; Cancellation</div>
     <h1>Refunds &amp; Cancellation</h1>
-    <p>Readora is free to use today. This page sets out how billing will work when paid features launch, and how to cancel.</p>
+    <p>Inkwell is free to use today. This page sets out how billing will work when paid features launch, and how to cancel.</p>
     <div class="updated">Last updated: <?= htmlspecialchars($updated ?? '26 October 2026') ?></div>
   </div>
 </section>
@@ -27,7 +27,7 @@ $legalNav = [
     <div class="prose">
       <h2 id="today">Nothing is charged today</h2>
       <div class="callout">
-        <p>Payments are not currently enabled on Readora. Reading, publishing, commenting and building lists are free. If you have not been charged by Readora, there is nothing to refund — and any charge claiming to be from us should be reported to <a href="mailto:safety@readora.app">safety@readora.app</a>.</p>
+        <p>Payments are not currently enabled on Inkwell. Reading, publishing, commenting and building lists are free. If you have not been charged by Inkwell, there is nothing to refund — and any charge claiming to be from us should be reported to <a href="mailto:safety@inkwell.app">safety@inkwell.app</a>.</p>
       </div>
 
       <h2 id="future">If paid features launch</h2>
@@ -36,7 +36,7 @@ $legalNav = [
       <h3>Subscription billing</h3>
       <ul>
         <li>Subscriptions renew automatically at the interval shown at checkout until cancelled.</li>
-        <li>Payment is taken at the start of each period, through a third-party payment processor. Readora does not store your full card details.</li>
+        <li>Payment is taken at the start of each period, through a third-party payment processor. Inkwell does not store your full card details.</li>
         <li>Prices are shown with applicable taxes included or added at checkout, depending on your region.</li>
       </ul>
 
@@ -62,7 +62,7 @@ $legalNav = [
       <p>Reader-funded writer earnings are not enabled. If they become available, payout terms will be published separately and will cover thresholds, verification, tax documentation and the schedule on which earnings are released.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>Billing questions: <a href="mailto:billing@readora.app">billing@readora.app</a><br>General support: <a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?>"><?= htmlspecialchars($supportEmail ?? 'support@readora.app') ?></a></p>
+      <p>Billing questions: <a href="mailto:billing@inkwell.app">billing@inkwell.app</a><br>General support: <a href="mailto:<?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?>"><?= htmlspecialchars($supportEmail ?? 'support@inkwell.app') ?></a></p>
       <p>Include the email address on your account and, if available, the transaction reference from your receipt.</p>
     </div>
   </div>

@@ -29,12 +29,12 @@ class ShareController extends Controller
         $description = trim(strip_tags((string) ($story['subtitle'] ?? '')));
 
         $meta = [
-            'title' => $story['title'] . ' by ' . $story['author'] . ' — Readora',
-            'description' => mb_substr($description !== '' ? $description : 'Read ' . $story['title'] . ' on Readora.', 0, 300),
+            'title' => $story['title'] . ' by ' . $story['author'] . ' — Inkwell',
+            'description' => mb_substr($description !== '' ? $description : 'Read ' . $story['title'] . ' on Inkwell.', 0, 300),
             'image' => $this->coverUrl($story['cover'] ?? null, $story['title'] ?? null),
             'url' => $this->baseUrl() . '/story/' . $story['uuid'],
             'type' => 'book',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
 
         return $this->renderShare('share/story', [
@@ -61,11 +61,11 @@ class ShareController extends Controller
 
         $meta = [
             'title' => 'Chapter ' . (int) $number . ': ' . $chapter['title'] . ' — ' . $story['title'],
-            'description' => mb_substr($description !== '' ? $description : $story['title'] . ' on Readora.', 0, 300),
+            'description' => mb_substr($description !== '' ? $description : $story['title'] . ' on Inkwell.', 0, 300),
             'image' => $this->coverUrl($story['cover'] ?? null, $story['title'] ?? null),
             'url' => $this->baseUrl() . '/story/' . $story['uuid'] . '/chapter/' . (int) $number,
             'type' => 'article',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
 
         return $this->renderShare('share/chapter', [
@@ -85,12 +85,12 @@ class ShareController extends Controller
 
         $bio = trim(strip_tags((string) ($profile['bio'] ?? '')));
         $meta = [
-            'title' => $profile['display_name'] . ' — Readora',
-            'description' => mb_substr($bio !== '' ? $bio : $profile['display_name'] . ' writes on Readora.', 0, 300),
+            'title' => $profile['display_name'] . ' — Inkwell',
+            'description' => mb_substr($bio !== '' ? $bio : $profile['display_name'] . ' writes on Inkwell.', 0, 300),
             'image' => $this->avatarUrl($profile['avatar'] ?? null, $profile['display_name'] ?? null),
             'url' => $this->baseUrl() . '/author/' . $profile['uuid'],
             'type' => 'profile',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
 
         return $this->renderShare('share/author', [
@@ -136,7 +136,7 @@ class ShareController extends Controller
         $meta = [
             'title' => $list['name'] . ' — a reading list by ' . $list['username'],
             'description' => mb_substr(
-                $description !== '' ? $description : $count . ' ' . ($count === 1 ? 'story' : 'stories') . ' curated on Readora.',
+                $description !== '' ? $description : $count . ' ' . ($count === 1 ? 'story' : 'stories') . ' curated on Inkwell.',
                 0,
                 300
             ),
@@ -145,7 +145,7 @@ class ShareController extends Controller
                 : $this->defaultImage(),
             'url' => $this->baseUrl() . '/list/' . $list['uuid'],
             'type' => 'website',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
 
         return $this->renderShare('share/list', [
@@ -168,12 +168,12 @@ class ShareController extends Controller
         http_response_code(404);
         $this->layout = 'share';
         $meta = [
-            'title' => $message . ' — Readora',
-            'description' => 'This page could not be found on Readora.',
+            'title' => $message . ' — Inkwell',
+            'description' => 'This page could not be found on Inkwell.',
             'image' => $this->defaultImage(),
             'url' => $this->baseUrl() . ($_SERVER['REQUEST_URI'] ?? '/'),
             'type' => 'website',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
         \app\services\ShareMeta::set($meta);
 
@@ -186,13 +186,13 @@ class ShareController extends Controller
 
     private function defaultImage(): string
     {
-        return $this->baseUrl() . '/social-cover?title=' . rawurlencode('Readora') . '&key=author';
+        return $this->baseUrl() . '/social-cover?title=' . rawurlencode('Inkwell') . '&key=author';
     }
 
     private function coverUrl(?string $cover, ?string $title): string
     {
         $cover = (string) ($cover ?? '');
-        $title = (string) ($title ?? 'Readora');
+        $title = (string) ($title ?? 'Inkwell');
 
         if ($cover !== '' && str_starts_with($cover, 'http')) {
             return $cover;
@@ -204,7 +204,7 @@ class ShareController extends Controller
     private function avatarUrl(?string $avatar, ?string $name): string
     {
         $avatar = (string) ($avatar ?? '');
-        $name = (string) ($name ?? 'Readora');
+        $name = (string) ($name ?? 'Inkwell');
 
         if ($avatar !== '' && str_starts_with($avatar, 'data:')) {
             return $this->defaultImage();

@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Community</div>
     <h1>Read together, not alone.</h1>
-    <p>Discussion on Readora lives next to the story it belongs to. Comments sit under the chapter, reviews sit on the story page, and reading lists are shareable — so recommendations stay close to the work.</p>
+    <p>Discussion on Inkwell lives next to the story it belongs to. Comments sit under the chapter, reviews sit on the story page, and reading lists are shareable — so recommendations stay close to the work.</p>
   </div>
 </section>
 

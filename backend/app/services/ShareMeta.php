@@ -16,12 +16,12 @@ class ShareMeta
     public static function get(): array
     {
         return self::$meta ?? [
-            'title' => 'Readora — read freely',
-            'description' => 'Discover serialised fiction from independent writers on Readora.',
+            'title' => 'Inkwell — read freely',
+            'description' => 'Discover serialised fiction from independent writers on Inkwell.',
             'image' => '',
             'url' => '/',
             'type' => 'website',
-            'site_name' => 'Readora',
+            'site_name' => 'Inkwell',
         ];
     }
 }

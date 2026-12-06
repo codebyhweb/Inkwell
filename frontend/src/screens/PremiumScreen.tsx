@@ -62,8 +62,8 @@ export function PremiumScreen({ navigation }: Props) {
           <Text style={[styles.heading, { color: colors.text, fontFamily: fonts.heading }]}>{available ? 'Go Premium' : 'Premium is not available yet'}</Text>
           <Text style={[styles.sub, { color: colors.muted, fontFamily: fonts.body }]}>
             {available
-              ? 'Unlock the best of Readora, everywhere you read.'
-              : 'Readora is free to read and free to publish. There is no paid tier and no billing is active.'}
+              ? 'Unlock the best of Inkwell, everywhere you read.'
+              : 'Inkwell is free to read and free to publish. There is no paid tier and no billing is active.'}
           </Text>
         </View>
 
@@ -110,7 +110,7 @@ export function PremiumScreen({ navigation }: Props) {
             ) : (
               <View style={[styles.notice, { backgroundColor: colors.card, borderColor: colors.border }]}>
                 <Text style={[styles.noticeText, { color: colors.muted, fontFamily: fonts.body }]}>
-                  Nothing on this screen can be purchased. If a third-party site claims to sell Readora Premium, it is not us.
+                  Nothing on this screen can be purchased. If a third-party site claims to sell Inkwell Premium, it is not us.
                 </Text>
               </View>
             )}

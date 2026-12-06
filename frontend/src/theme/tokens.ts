@@ -1,4 +1,4 @@
-/** Readora design tokens — faithfully ported from the approved UI mockup. */
+/** Inkwell design tokens — faithfully ported from the approved UI mockup. */
 
 export interface ThemeColors {
   bg: string;

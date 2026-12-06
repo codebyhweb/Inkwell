@@ -226,7 +226,7 @@ export function StoryDetailScreen({ route, navigation }: Props) {
 
   const onShare = async () => {    try {
       await Share.share({
-        message: `Reading "${story.title}" by ${story.author} on Readora.`,
+        message: `Reading "${story.title}" by ${story.author} on Inkwell.`,
         title: story.title,
       });
     } catch {

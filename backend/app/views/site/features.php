@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> / Features</div>
     <h1>Everything you need to read and publish.</h1>
-    <p>Readora combines a distraction-free reader, a syncing library and a full writing studio in one place — so the story is the only thing you have to think about.</p>
+    <p>Inkwell combines a distraction-free reader, a syncing library and a full writing studio in one place — so the story is the only thing you have to think about.</p>
   </div>
 </section>
 
@@ -124,7 +124,7 @@
       <div class="card">
         <div class="ico">◧</div>
         <h3>Publishing readiness checks</h3>
-        <p>Before you publish, Readora tells you exactly what is missing — cover, description, genre, language, content rating or a copyright declaration.</p>
+        <p>Before you publish, Inkwell tells you exactly what is missing — cover, description, genre, language, content rating or a copyright declaration.</p>
       </div>
     </div>
   </div>

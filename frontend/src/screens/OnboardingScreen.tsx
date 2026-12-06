@@ -42,7 +42,7 @@ export function OnboardingScreen({ navigation }: Props) {
           floating
         />
         <Text style={[styles.heading, { color: colors.text, fontFamily: fonts.heading }]}>
-          Welcome to Readora
+          Welcome to Inkwell
         </Text>
         <Text style={[styles.tagline, { color: colors.muted, fontFamily: fonts.body }]}>
           Millions of stories. One cozy place to read, discover and write. Your next

@@ -4,7 +4,7 @@
 <div class="top">
   <div>
     <h1>Writer profile</h1>
-    <div class="sub">This is how readers see you across Readora.</div>
+    <div class="sub">This is how readers see you across Inkwell.</div>
   </div>
 </div>
 

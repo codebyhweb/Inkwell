@@ -114,7 +114,7 @@ export function SettingsScreen({ navigation }: Props) {
           <Row
             icon={<SettingsIcon size={18} color={colors.text} />}
             label="About"
-            onPress={() => showToast('Readora v1.0.0', 'info')}
+            onPress={() => showToast('Inkwell v1.0.0', 'info')}
             last
           />
         </View>

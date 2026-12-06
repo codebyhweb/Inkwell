@@ -85,13 +85,13 @@ class m0030_admin_ops
 
         $settings = [
             ['site_description', 'Serialised fiction from independent writers.', 'general', 'string', 1],
-            ['site_logo_text', 'Readora', 'general', 'string', 1],
+            ['site_logo_text', 'Inkwell', 'general', 'string', 1],
             ['terms_url', '/terms', 'general', 'string', 1],
             ['privacy_url', '/privacy', 'general', 'string', 1],
             ['publication_policy', 'direct', 'moderation', 'select', 1],
             ['content_ratings_enabled', 'all,teen,mature', 'moderation', 'string', 1],
             ['maintenance_mode', '0', 'general', 'bool', 1],
-            ['maintenance_message', 'Readora is briefly offline for maintenance. Back soon.', 'general', 'string', 1],
+            ['maintenance_message', 'Inkwell is briefly offline for maintenance. Back soon.', 'general', 'string', 1],
             ['registration_open', '1', 'general', 'bool', 1],
             ['registration_requires_verification', '0', 'general', 'bool', 0],
             ['comments_enabled', '1', 'reviews', 'bool', 1],

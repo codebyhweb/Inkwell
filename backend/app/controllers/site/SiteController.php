@@ -108,10 +108,10 @@ abstract class SiteController extends Controller
     protected function page(string $view, array $params = []): never
     {
         $params += [
-            'siteName' => $this->setting('site_name', 'Readora'),
+            'siteName' => $this->setting('site_name', 'Inkwell'),
             'tagline' => $this->setting('site_tagline', 'Every Story Begins Here'),
-            'description' => $this->setting('site_description', 'Readora is a reading and writing platform for original fiction — discover new voices, follow serialised stories and publish your own.'),
-            'supportEmail' => $this->setting('support_email', 'support@readora.app'),
+            'description' => $this->setting('site_description', 'Inkwell is a reading and writing platform for original fiction — discover new voices, follow serialised stories and publish your own.'),
+            'supportEmail' => $this->setting('support_email', 'support@inkwell.app'),
             'pages' => self::PAGES,
             'legal' => self::LEGAL,
             'currentPath' => rtrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/', '/') ?: '/',

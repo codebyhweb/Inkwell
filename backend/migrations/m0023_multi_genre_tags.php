@@ -47,7 +47,7 @@ class m0023_multi_genre_tags
                 ':uuid' => $this->uuid(),
                 ':name' => $name,
                 ':slug' => $slug,
-                ':desc' => $name . ' stories on Readora.',
+                ':desc' => $name . ' stories on Inkwell.',
                 ':ord' => $order,
                 ':created_at' => $now,
                 ':updated_at' => $now,

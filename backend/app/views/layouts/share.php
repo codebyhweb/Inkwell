@@ -11,7 +11,7 @@ $canonical = $meta['url'] ?? '/';
 <meta name="description" content="<?= htmlspecialchars($meta['description']) ?>">
 <link rel="canonical" href="<?= htmlspecialchars($canonical) ?>">
 
-<meta property="og:site_name" content="<?= htmlspecialchars($meta['site_name'] ?? 'Readora') ?>">
+<meta property="og:site_name" content="<?= htmlspecialchars($meta['site_name'] ?? 'Inkwell') ?>">
 <meta property="og:type" content="<?= htmlspecialchars($meta['type'] ?? 'website') ?>">
 <meta property="og:title" content="<?= htmlspecialchars($meta['title']) ?>">
 <meta property="og:description" content="<?= htmlspecialchars($meta['description']) ?>">
@@ -78,12 +78,12 @@ h2{font-family:Georgia,serif;font-size:19px;margin:26px 0 12px}
 <body>
 <div class="wrap">
   <div class="top">
-    <a class="brand" href="/">Readora<span>Read freely</span></a>
-    <a class="btn" href="/">Open Readora</a>
+    <a class="brand" href="/">Inkwell<span>Read freely</span></a>
+    <a class="btn" href="/">Open Inkwell</a>
   </div>
   {{content}}
   <div class="foot">
-    Shared from Readora · <a href="<?= htmlspecialchars($meta['url']) ?>"><?= htmlspecialchars($meta['url']) ?></a>
+    Shared from Inkwell · <a href="<?= htmlspecialchars($meta['url']) ?>"><?= htmlspecialchars($meta['url']) ?></a>
   </div>
 </div>
 <script>

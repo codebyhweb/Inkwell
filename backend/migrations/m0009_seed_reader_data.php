@@ -16,7 +16,7 @@ class m0009_seed_reader_data
     {
         $db = Application::$app->db;
 
-        $readerId = $this->findId($db, 'readers', 'email', 'amara@readora.test');
+        $readerId = $this->findId($db, 'readers', 'email', 'amara@inkwell.test');
         if (!$readerId) {
             return;
         }

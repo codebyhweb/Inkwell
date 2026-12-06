@@ -23,7 +23,7 @@ $stats = $profile['stats'] ?? [];
         <div class="stat"><b><?= (float) ($stats['avg_rating'] ?? 0) > 0 ? number_format((float) $stats['avg_rating'], 2) : '—' ?></b><span>Rating</span></div>
       </div>
       <div class="share-bar">
-        <a class="btn" href="/">Follow on Readora</a>
+        <a class="btn" href="/">Follow on Inkwell</a>
         <button class="btn ghost" type="button" data-copy="<?= $authorUrl ?>">Copy link</button>
         <button class="btn ghost" type="button" data-native-share data-url="<?= $authorUrl ?>" data-title="<?= htmlspecialchars($profile['display_name']) ?>">Share</button>
       </div>

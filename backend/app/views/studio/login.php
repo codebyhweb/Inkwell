@@ -6,7 +6,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sign in — Readora Writer Studio</title>
+<title>Sign in — Inkwell Writer Studio</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F7F3EE;--card:#FFFFFF;--ink:#2A211B;--muted:#8A7A6B;--line:#E8DED3;--purple:#6F4E37;--accent:#B08968;--danger:#B3261E}

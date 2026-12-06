@@ -21,14 +21,14 @@ class NotificationMailer
     public static function accountLink(string $to, string $name, string $kind, string $token): bool
     {
         if ($kind === 'verify') {
-            $subject = 'Verify your Readora email';
+            $subject = 'Verify your Inkwell email';
             $title = 'Verify your email address';
-            $content = "Hi {$name}, confirm your email so we can secure your Readora account.";
+            $content = "Hi {$name}, confirm your email so we can secure your Inkwell account.";
             $actionText = 'Verify email';
         } else {
-            $subject = 'Reset your Readora password';
+            $subject = 'Reset your Inkwell password';
             $title = 'Reset your password';
-            $content = "Hi {$name}, we received a request to reset your Readora password. This link expires in one hour.";
+            $content = "Hi {$name}, we received a request to reset your Inkwell password. This link expires in one hour.";
             $actionText = 'Reset password';
         }
 

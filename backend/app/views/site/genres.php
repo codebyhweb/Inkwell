@@ -45,7 +45,7 @@ $icons = [
           <div class="cv"><?= htmlspecialchars((string) $b['title']) ?></div>
           <div class="bd">
             <b><?= htmlspecialchars((string) $b['title']) ?></b>
-            <small><?= htmlspecialchars((string) ($b['genre_name'] ?? 'Readora')) ?> · <?= htmlspecialchars((string) ($b['writer_name'] ?? '')) ?></small>
+            <small><?= htmlspecialchars((string) ($b['genre_name'] ?? 'Inkwell')) ?> · <?= htmlspecialchars((string) ($b['writer_name'] ?? '')) ?></small>
           </div>
         </a>
       <?php endforeach; ?>

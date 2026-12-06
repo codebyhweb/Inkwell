@@ -7,7 +7,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Admin sign in — Readora</title>
+<title>Admin sign in — Inkwell</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0F1115;--panel:#171A21;--panel2:#1E222B;--line:#2A2F3A;--ink:#E9EDF4;--muted:#8C94A6;--accent:#6C8CFF;--bad:#FF6B6B}
@@ -31,7 +31,7 @@ button:hover{opacity:.9}
 <body>
 <div class="login-wrap">
   <div class="login-card">
-    <h1>Readora<span>.</span> Admin</h1>
+    <h1>Inkwell<span>.</span> Admin</h1>
     <div class="sub">Staff access only.</div>
 
     <?php if (!empty($error)): ?>

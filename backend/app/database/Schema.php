@@ -9,9 +9,9 @@ use PDO;
 use Throwable;
 
 /**
- * Readora Schema Builder
+ * Inkwell Schema Builder
  * ----------
- * A tiny, driver-portable DDL helper used by the Readora migrations.
+ * A tiny, driver-portable DDL helper used by the Inkwell migrations.
  * Supports SQLite (default dev), MySQL, and PostgreSQL.
  *
  * Convention enforced by the product spec:

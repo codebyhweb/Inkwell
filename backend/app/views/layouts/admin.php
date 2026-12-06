@@ -39,7 +39,7 @@ foreach ($groups as $groupLabel => $paths) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Admin — Readora</title>
+<title>Admin — Inkwell</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -166,13 +166,13 @@ textarea{resize:vertical;min-height:90px;line-height:1.55}
 <body>
 <div class="topbar">
   <button class="burger" type="button" aria-label="Open menu" onclick="document.body.classList.add('nav-open')"><i></i><i></i><i></i></button>
-  <div class="tb-brand">Readora<span>.</span></div>
+  <div class="tb-brand">Inkwell<span>.</span></div>
 </div>
 <div class="scrim" onclick="document.body.classList.remove('nav-open')"></div>
 <div class="shell">
   <aside class="side">
     <div class="side-head">
-      <div class="brand">Readora<span style="color:var(--accent)">.</span><small>Admin Portal</small></div>
+      <div class="brand">Inkwell<span style="color:var(--accent)">.</span><small>Admin Portal</small></div>
       <button class="side-close" type="button" aria-label="Close menu" onclick="document.body.classList.remove('nav-open')">&times;</button>
     </div>
 

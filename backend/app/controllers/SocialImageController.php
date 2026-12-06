@@ -19,7 +19,7 @@ class SocialImageController extends Controller
 
     public function cover($request)
     {
-        $title = trim((string) ($_GET['title'] ?? 'Readora'));
+        $title = trim((string) ($_GET['title'] ?? 'Inkwell'));
         $key = strtolower(trim((string) ($_GET['key'] ?? 'purple')));
         $palette = self::PALETTES[$key] ?? self::PALETTES['purple'];
 
@@ -44,7 +44,7 @@ class SocialImageController extends Controller
             . '<circle cx="1050" cy="110" r="180" fill="#FFFFFF" opacity="0.06"/>'
             . '<circle cx="140" cy="560" r="140" fill="#FFFFFF" opacity="0.05"/>'
             . $text
-            . '<text x="60" y="560" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#FFFFFF" opacity="0.85">Readora</text>'
+            . '<text x="60" y="560" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#FFFFFF" opacity="0.85">Inkwell</text>'
             . '</svg>';
 
         header('Content-Type: image/svg+xml; charset=utf-8');
@@ -80,6 +80,6 @@ class SocialImageController extends Controller
             $lines[$maxLines - 1] = mb_substr($lines[$maxLines - 1], 0, $perLine - 1) . '…';
         }
 
-        return $lines === [] ? ['Readora'] : $lines;
+        return $lines === [] ? ['Inkwell'] : $lines;
     }
 }

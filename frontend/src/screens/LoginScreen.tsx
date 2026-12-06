@@ -114,7 +114,7 @@ export function LoginScreen({ navigation }: Props) {
 
           <View style={styles.footer}>
             <Text style={[styles.footerText, { color: colors.muted, fontFamily: fonts.body }]}>
-              New to Readora?
+              New to Inkwell?
             </Text>
             <Pressable onPress={() => navigation.replace('Register')}>
               <Text style={[styles.footerLink, { color: colors.purple, fontFamily: fonts.bodySemi }]}>

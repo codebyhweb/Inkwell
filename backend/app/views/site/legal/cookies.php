@@ -26,7 +26,7 @@ $legalNav = [
     </aside>
     <div class="prose">
       <h2 id="what">What cookies are</h2>
-      <p>A cookie is a small text file a website stores in your browser. Some are deleted when you close the tab (session cookies); others persist for a set period (persistent cookies). Readora also uses your browser's local storage and, in the mobile app, secure device storage — this policy covers all three, because the purpose is the same.</p>
+      <p>A cookie is a small text file a website stores in your browser. Some are deleted when you close the tab (session cookies); others persist for a set period (persistent cookies). Inkwell also uses your browser's local storage and, in the mobile app, secure device storage — this policy covers all three, because the purpose is the same.</p>
 
       <h2 id="categories">Categories we use</h2>
 
@@ -35,8 +35,8 @@ $legalNav = [
         <tr><th>Name</th><th>Purpose</th><th>Duration</th></tr>
         <tr><td><code>PHPSESSID</code></td><td>Identifies your browser session so you stay signed in to the Writer Studio or admin console.</td><td>Session</td></tr>
         <tr><td><code>csrf_token</code></td><td>Session-stored security token used to prevent cross-site request forgery on form submissions.</td><td>Session</td></tr>
-        <tr><td><code>readora.pos.*</code></td><td>Stores your current reading position per story in device storage so the reader can resume instantly.</td><td>Until cleared</td></tr>
-        <tr><td><code>readora.reader.prefs</code></td><td>Stores your reader settings — theme, typeface, size, line spacing and margins.</td><td>Until cleared</td></tr>
+        <tr><td><code>inkwell.pos.*</code></td><td>Stores your current reading position per story in device storage so the reader can resume instantly.</td><td>Until cleared</td></tr>
+        <tr><td><code>inkwell.reader.prefs</code></td><td>Stores your reader settings — theme, typeface, size, line spacing and margins.</td><td>Until cleared</td></tr>
       </table>
       <p>These cannot be switched off without breaking core functionality. They contain no advertising identifiers.</p>
 
@@ -73,7 +73,7 @@ $legalNav = [
       <p>If we add a cookie for a new purpose, we will update this page and, where the change is material, ask for your choice again.</p>
 
       <h2 id="contact">Questions</h2>
-      <p>Email <a href="mailto:privacy@readora.app">privacy@readora.app</a>. See also our <a href="/privacy">Privacy Policy</a>.</p>
+      <p>Email <a href="mailto:privacy@inkwell.app">privacy@inkwell.app</a>. See also our <a href="/privacy">Privacy Policy</a>.</p>
     </div>
   </div>
 </div>

@@ -9,10 +9,10 @@ class m0016_seed_community_readers
     private const PASSWORD = 'password123';
 
     private const READERS = [
-        ['linh.reads', 'linh@readora.test', 'Chasing quiet stories and strong coffee.'],
-        ['bookish.tomas', 'tomas@readora.test', 'Fantasy, folklore, and anything with a good map.'],
-        ['mira_pages', 'mira@readora.test', 'Poetry in the margins.'],
-        ['dev.arden', 'arden@readora.test', 'I read one chapter before bed. Every night.'],
+        ['linh.reads', 'linh@inkwell.test', 'Chasing quiet stories and strong coffee.'],
+        ['bookish.tomas', 'tomas@inkwell.test', 'Fantasy, folklore, and anything with a good map.'],
+        ['mira_pages', 'mira@inkwell.test', 'Poetry in the margins.'],
+        ['dev.arden', 'arden@inkwell.test', 'I read one chapter before bed. Every night.'],
     ];
 
     private const DISCUSSIONS = [
@@ -112,7 +112,7 @@ class m0016_seed_community_readers
     public function down(): void
     {
         $db = Application::$app->db->pdo;
-        $db->exec("DELETE FROM readers WHERE email IN ('linh@readora.test', 'tomas@readora.test', 'mira@readora.test', 'arden@readora.test')");
+        $db->exec("DELETE FROM readers WHERE email IN ('linh@inkwell.test', 'tomas@inkwell.test', 'mira@inkwell.test', 'arden@inkwell.test')");
     }
 
     private function uuid(): string
