@@ -8,7 +8,7 @@ class HomeController extends Controller
 {
     public function index()
     {
-        return $this->render('home', ['name' => 'H-Web Framework']);
+        return $this->render('home', ['name' => ' Framework']);
     }
 
     public function about()
