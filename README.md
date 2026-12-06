@@ -38,7 +38,7 @@ inkwell/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/inkwell
+git clone https://github.com/codebyhweb/Inkwell
 ```
 
 ```
