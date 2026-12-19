@@ -1,44 +1,41 @@
-# Dependencies
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
 node_modules/
-vendor/
-.venv/
-venv/
-__pycache__/
-.pytest_cache/
 
-# Secrets — never commit these
-.env
-.env.local
-.env.production
-.env.cpanel.example
-config.php
-config.local.php
-credentials.json
-*.pem
-*.key
-
-# Runtime / build output
+# Expo
+.expo/
 dist/
-build/
-.cache/
-cache/
-storage/logs/
-logs/
-*.log
-error_log*
+web-build/
+expo-env.d.ts
 
-# Databases and archives
-*.sqlite
-*.sqlite3
-*.db
-*.db-shm
-*.db-wal
-*.zip
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
 
-!.env.example
+# Metro
+.metro-health-check*
 
-# OS / editor
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
 .DS_Store
-Thumbs.db
-.idea/
-.vscode/
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
